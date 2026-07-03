@@ -1,0 +1,6 @@
+{
+  "name": "Mine Predictor SHA-256",
+  "description": "Producteur Mine SHA-256 100% Déterministe avec analyse IA par Vål Dë",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
